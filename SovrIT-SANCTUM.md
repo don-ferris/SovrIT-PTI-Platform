@@ -114,7 +114,6 @@ A declared and expected reboot event significantly increases trust.
 
 Planned reboot declarations may originate from:
 - SovrIT Steward,
-- SovrIT Fortitude,
 - maintenance orchestration systems,
 - update workflows,
 - or administrative scheduling systems.
@@ -170,7 +169,7 @@ This reduces exposure during live seizure events.
 | Relays | Remote continuity witnesses |
 | Custodian | Conditional key authority |
 | BlackFlag | Duress and coercion subsystem |
-| Steward/Fortitude | Operational continuity and maintenance orchestration |
+| Steward/Steward | Operational continuity and maintenance orchestration |
 
 ---
 
@@ -194,16 +193,16 @@ The engine determines whether:
 
 ---
 
-## 5. SovrIT Steward & Fortitude
+## 5. SovrIT Steward
 
-Steward and Fortitude are trusted operational orchestration systems responsible for:
+SovrIT Steward is a trusted operational orchestration systems responsible for:
 - maintenance coordination,
 - autonomous rebuilds,
 - patch scheduling,
 - resilience operations,
 - and continuity declarations.
 
-One of their most important functions within SANCTUM is the publication of:
+One of its most important functions within SANCTUM is the publication of:
 
 #### Planned Reboot Declarations
 
@@ -214,7 +213,7 @@ These declarations indicate:
 - and anticipated infrastructure state changes.
 
 This allows SANCTUM to distinguish:
-- expected operational behavior,
+- expected operational behavior
 from:
 - suspicious or adversarial events.
 
