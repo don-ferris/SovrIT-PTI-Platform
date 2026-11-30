@@ -29,6 +29,11 @@
 > **Description:** Delegates routine tasks and decision-making to the PTI, improving reliability, efficiency, and consistency.<br />
 > **Fulfilled By:**<br />
 > - TBD
+> - 
+## Resilience
+> **Description:** Monitors and maintains the PTI in a state of high availability, repairing/restarting/rebuilding/replacing services as necessary and failing over to backup systems when nodes/links go offline.<br />
+> **Fulfilled By:**<br />
+> - TBD
 ## Home Management
 > **Description:** Coordinates and manages residential systems and services that support daily living within the PTI.<br />
 > **Fulfilled By:**<br />
